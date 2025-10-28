@@ -1,0 +1,62 @@
+#countLabel {
+  display: block;
+  font-size: 100px;
+  text-align: center;
+  margin-top: -4px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.btnCounts {
+  text-align: center;
+  margin-top: 20px;
+}
+.buttons1 {
+  padding: 10px 20px;
+  font-size: 15px;
+  color: white;
+  background-color: #118211;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.25s;
+}
+.buttons1:hover{
+  background-color: #115a11;
+}
+.buttons2 {
+  padding: 10px 20px;
+  font-size: 15px;
+  color: white;
+  background-color: #1818a5;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.25s;
+}
+.buttons2:hover{
+  background-color: #0c0c72;
+}
+.buttons3 {
+  padding: 10px 20px;
+  font-size: 15px;
+  color: white;
+  background-color: #921212;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.25s;
+}
+.buttons3:hover{
+  background-color: rgb(102, 18, 18);
+}
+.whole{
+  background-color: beige;
+  width: 350px;
+  padding: 50px;
+  margin-left: 500px;
+  margin-top: 200px;
+  border-radius: 5px ;
+  box-shadow: 0 0 20px;
+}
+#result{
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  margin-top: 20px;
+  font-size: 20px;
+}
